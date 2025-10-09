@@ -1,4 +1,4 @@
-package crud;
+package controller;
 
 public class ql {
 
